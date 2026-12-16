@@ -13,6 +13,11 @@
 # Understand how Python stores, identifies, and processes data.
 # These concepts are essential for NumPy, PyTorch, and Deep Learning.
 # ================================================================
+# বাংলা ব্যাখ্যা:
+# এই ফাইলে Python-এর variable, data type, type যাচাই, type রূপান্তর, একাধিক variable assign,
+# নামের নিয়ম এবং বাস্তব উদাহরণ দেখানো হয়েছে।
+# লক্ষ্য: Python কীভাবে ডেটা জমা রাখে ও প্রসেস করে তা বোঝা।
+# এই ধারণাগুলো NumPy, PyTorch ও Deep Learning-এর জন্য অত্যন্ত জরুরি।
 
 
 # ################################################################
@@ -33,18 +38,28 @@
 #
 # Python automatically identifies the data type.
 # We do not need to declare the variable type manually.
+#
+# বাংলা: Variable হলো ডেটার গায়ে লাগানো একটা নামের লেবেল (যেন বাক্সের গায়ে নাম লেখা)।
+# ওপরের উদাহরণে name হলো নাম, = হলো মান বসানোর চিহ্ন (assignment), "Arafat" হলো মান।
+# Python নিজেই বুঝে নেয় মানটার ধরন কী, তাই আলাদাভাবে type লিখতে হয় না।
 
 # Creating different variables
 
 name = "Arafat"          # Stores a person's name (String)
+                         # বাংলা: নাম (লেখা/String)
 age = 33                 # Stores age (Integer)
+                         # বাংলা: বয়স (পূর্ণসংখ্যা/Integer)
 height = 5.8             # Stores height (Float)
+                         # বাংলা: উচ্চতা (দশমিক সংখ্যা/Float)
 is_student = True        # Stores student status (Boolean)
+                         # বাংলা: ছাত্র কিনা (সত্য/মিথ্যা, Boolean)
 
 # Printing variable values
 #
 # The print() function displays information on the screen.
 # We can print multiple variables using separate print statements.
+#
+# বাংলা: print() ফাংশন স্ক্রিনে মান দেখায়। কমা দিয়ে একাধিক জিনিস এক লাইনে প্রিন্ট করা যায়।
 
 print("\n1. VARIABLES IN PYTHON")
 print("------------------------------")
@@ -82,6 +97,11 @@ print("Is Student:", is_student)
 #
 # Understanding data types is important because different
 # operations are performed on different types of data.
+#
+# বাংলা: Data type বলে দেয় একটা variable কী ধরনের মান রাখতে পারে।
+#   int     = পূর্ণসংখ্যা, float = দশমিক সংখ্যা, str = লেখা (text),
+#   bool    = সত্য/মিথ্যা, complex = জটিল সংখ্যা (বাস্তব + কাল্পনিক অংশ)।
+# ধরন জানা জরুরি, কারণ ভিন্ন ধরনের ডেটায় ভিন্ন অপারেশন চলে।
 
 
 # 2.1 Integer (int)
@@ -91,7 +111,7 @@ print("Is Student:", is_student)
 #
 # Examples: 10, 100, -50, 0
 
-integer_number = 100
+integer_number = 100       # বাংলা: পূর্ণসংখ্যা, দশমিক ছাড়া
 
 # 2.2 Float (float)
 #
@@ -99,7 +119,7 @@ integer_number = 100
 #
 # Examples: 10.5, 3.14, 99.99
 
-float_number = 10.5
+float_number = 10.5        # বাংলা: দশমিকযুক্ত সংখ্যা
 
 # 2.3 String (str)
 #
@@ -108,7 +128,7 @@ float_number = 10.5
 #
 # Examples: "Python", 'Machine Learning'
 
-string_value = "Deep Learning"
+string_value = "Deep Learning"    # বাংলা: উদ্ধৃতি চিহ্নের (' অথবা ") ভেতরে লেখা
 
 # 2.4 Boolean (bool)
 #
@@ -120,7 +140,7 @@ string_value = "Deep Learning"
 # Important:
 # T and F must be uppercase in True and False.
 
-boolean_value = True
+boolean_value = True       # বাংলা: শুধু True অথবা False; প্রথম অক্ষর বড় হাতের হতে হবে
 
 # 2.5 Complex (complex)
 #
@@ -132,7 +152,7 @@ boolean_value = True
 # 2 -> Real part
 # 3j -> Imaginary part
 
-complex_number = 2 + 3j
+complex_number = 2 + 3j    # বাংলা: 2 = বাস্তব অংশ, 3j = কাল্পনিক অংশ
 
 
 # Displaying all data type values
@@ -168,6 +188,9 @@ print("Complex:", complex_number)
 # <class 'int'>
 #
 # This means the variable age contains an integer value.
+#
+# বাংলা: type() ফাংশন দিয়ে জানা যায় কোনো variable-এর মানটা কোন ধরনের।
+# DL-এ ডেটার type ভুল হলে প্রায়ই error আসে, তাই এই যাচাই কাজে লাগে।
 
 
 print("\n3. CHECKING DATA TYPES")
@@ -214,6 +237,10 @@ print("Complex Type:", type(complex_number))
 #
 # Type conversion is frequently required when processing
 # datasets and preparing numerical data for Machine Learning.
+#
+# বাংলা: Type conversion মানে এক ধরনের মানকে অন্য ধরনে বদলানো।
+# int(), float(), str(), bool() ফাংশন দিয়ে এটা করা হয়।
+# ডেটাসেট প্রসেস করার সময় লেখার সংখ্যাকে আসল সংখ্যায় রূপান্তর করা খুব সাধারণ কাজ।
 
 
 print("\n4. TYPE CONVERSION")
@@ -230,7 +257,7 @@ x = 10
 
 # float() converts the integer into a floating-point number.
 
-y = float(x)
+y = float(x)      # বাংলা: 10 হয়ে যায় 10.0
 
 print("\nInteger to Float:")
 print("Original Value:", x)
@@ -258,6 +285,8 @@ a = 15.75
 #
 # Therefore:
 # 15.75 becomes 15
+#
+# বাংলা: int() দশমিকের পরের অংশ ফেলে দেয় (truncate), রাউন্ড করে না। তাই 15.75 → 15।
 
 b = int(a)
 
@@ -277,6 +306,8 @@ number = 100
 # str() converts the integer into text.
 # After conversion, mathematical addition is no longer
 # directly performed as numeric addition.
+#
+# বাংলা: str() সংখ্যাকে লেখায় (text) রূপান্তর করে। এর পর + দিলে যোগ হয় না, জুড়ে যায়।
 
 text = str(number)
 
@@ -296,6 +327,8 @@ value = "500"
 
 # int() converts the numeric string into an integer.
 # Now we can perform mathematical calculations.
+#
+# বাংলা: "500" লেখাকে int() দিয়ে আসল সংখ্যায় বদলালে হিসাব করা যায়।
 
 result = int(value)
 
@@ -317,6 +350,7 @@ print("Calculation:", result + 100)
 price = "99.99"
 
 # float() converts the numeric string into a float.
+# বাংলা: "99.99" লেখাকে float() দিয়ে দশমিক সংখ্যায় রূপান্তর
 
 converted_price = float(price)
 
@@ -343,6 +377,8 @@ print("Data Type:", type(converted_price))
 #
 # In general, zero and empty values are False.
 # Most non-zero and non-empty values are True.
+#
+# বাংলা: শূন্য (0) ও খালি ("") মান False হয়; বাকি প্রায় সব মান (ঋণাত্বক সংখ্যাসহ) True হয়।
 
 number = 1
 
@@ -367,6 +403,8 @@ print("bool('Python'):", bool("Python"))
 # variables in a single statement.
 #
 # This makes code shorter and easier to read.
+#
+# বাংলা: Python-এ এক লাইনে অনেকগুলো variable-এ মান দেওয়া যায়, ফলে কোড ছোট ও পড়া সহজ হয়।
 
 
 print("\n5. MULTIPLE VARIABLE ASSIGNMENT")
@@ -382,6 +420,8 @@ print("------------------------------")
 # First value  -> student_name
 # Second value -> student_age
 # Third value  -> city
+#
+# বাংলা: ক্রম অনুসারে মানগুলো variable-গুলোতে যায় (unpacking)।
 
 student_name, student_age, city = "Arafat", 33, "Dhaka"
 
@@ -397,6 +437,8 @@ print("City:", city)
 # We can assign the same value to multiple variables.
 #
 # All three variables will contain the value 100.
+#
+# বাংলা: একই মান তিনটা variable-এই দেওয়া হলো।
 
 a = b = c = 100
 
@@ -433,6 +475,11 @@ print("C:", c)
 #
 # Example:
 # age and Age are two different variables.
+#
+# বাংলা: নামের নিয়মগুলো:
+#   ১) অক্ষর বা আন্ডারস্কোর (_) দিয়ে শুরু হতে হবে  ২) সংখ্যা দিয়ে শুরু হবে না
+#   ৩) অক্ষর, সংখ্যা, _ থাকতে পারে  ৪) ফাঁকা (space) চলবে না
+#   ৫) Python-এর keyword (যেমন class) নাম হিসেবে নেই  ৬) ছোট-বড় হাতের অক্ষর আলাদা (age ≠ Age)
 
 
 print("\n6. VARIABLE NAMING RULES")
@@ -444,6 +491,7 @@ print("------------------------------")
 # ------------------------------------------------
 
 # These variable names follow Python naming rules.
+# বাংলা: এই নামগুলো সব নিয়ম মেনেছে, তাই বৈধ।
 
 first_name = "Arafat"
 student_age = 25
@@ -477,6 +525,9 @@ print("Student 2:", student2)
 #
 # class = "Python"
 # Reason: 'class' is a reserved Python keyword.
+#
+# বাংলা: এগুলো চালালে SyntaxError আসত, তাই comment আকারে রাখা হয়েছে।
+#   (সংখ্যা দিয়ে শুরু, হাইফেন, ফাঁকা, আর keyword নাম হিসেবে নিষিদ্ধ)
 
 
 # ------------------------------------------------
@@ -485,6 +536,7 @@ print("Student 2:", student2)
 
 # Python is case-sensitive.
 # Therefore, name, Name, and NAME are different variables.
+# বাংলা: ছোট-বড় হাতের অক্ষরের পার্থক্যে তিনটা আলাদা variable
 
 name = "Arafat"
 Name = "Rahim"
@@ -507,6 +559,8 @@ print("NAME:", NAME)
 #
 # This example demonstrates how variables are used
 # in a real-world programming scenario.
+#
+# বাংলা: এখানে বিভিন্ন data type ব্যবহার করে একজন ছাত্রের প্রোফাইল বানানো হয়েছে।
 
 
 print("\n7. STUDENT INFORMATION SYSTEM")
@@ -516,10 +570,15 @@ print("------------------------------")
 # Student information
 
 student_name = "Arafat"                 # String
+                                        # লেখা: ছাত্রের নাম
 student_id = 101                        # Integer
+                                        # পূর্ণসংখ্যা: আইডি নম্বর
 department = "Computer Science"         # String
+                                        # লেখা: বিভাগ
 cgpa = 3.56                             # Float
+                                        # দশমিক সংখ্যা: CGPA
 is_graduated = True                     # Boolean
+                                        # সত্য/মিথ্যা: গ্র্যাজুয়েট কিনা
 
 
 # Displaying student information
@@ -559,6 +618,9 @@ print("Graduation Status Type:", type(is_graduated))
 #
 # This example introduces basic numerical calculations.
 # Similar calculations are used in data analysis and ML.
+#
+# বাংলা: ৩টা বিষয়ের নম্বর থেকে গড় বের করা। সূত্র: গড় = মোট নম্বর ÷ বিষয় সংখ্যা।
+# ডেটা অ্যানালিসিস ও ML-এ এরকম হিসাব প্রায়ই লাগে।
 
 
 print("\n8. AVERAGE MARKS CALCULATOR")
@@ -574,13 +636,14 @@ chemistry = 80
 
 # Adding all subject marks
 
-total_marks = math + physics + chemistry
+total_marks = math + physics + chemistry     # বাংলা: 85 + 90 + 80 = 255
 
 # Calculating average marks
 #
 # The division operator (/) returns a float value.
+# বাংলা: / ভাগ সবসময় float (দশমিক) ফল দেয়
 
-average_marks = total_marks / 3
+average_marks = total_marks / 3              # বাংলা: 255 ÷ 3 = 85.0
 
 
 # Displaying subject marks and results
@@ -601,6 +664,8 @@ print("Average Marks:", average_marks)
 #
 # Try to understand each example and modify the values
 # to observe how the output changes.
+#
+# বাংলা: ছোট ছোট অনুশীলন। মান বদলে দেখো আউটপুট কীভাবে বদলায়।
 
 
 print("\n9. BASIC PYTHON PRACTICE")
@@ -612,6 +677,7 @@ print("------------------------------")
 # ------------------------------------------------
 
 # Create variables using different data types.
+# বাংলা: ভিন্ন ভিন্ন type-এর variable বানানো
 
 my_name = "Arafat"
 my_age = 33
@@ -631,10 +697,12 @@ print("Learning Python:", learning_python)
 # ------------------------------------------------
 
 # Convert a decimal number into an integer.
+# বাংলা: দশমিক সংখ্যাকে পূর্ণসংখ্যায় রূপান্তর
 
 decimal_number = 25.75
 
 # int() removes the decimal portion.
+# বাংলা: int() দশমিকের অংশ বাদ দেয় → 25
 
 integer_result = int(decimal_number)
 
@@ -650,12 +718,13 @@ print("Converted Number:", integer_result)
 
 # Convert a numeric string into an integer.
 # Then add another number to the converted value.
+# বাংলা: "250" লেখাকে সংখ্যায় বদলে তার সাথে 50 যোগ করা
 
 numeric_string = "250"
 
 converted_number = int(numeric_string)
 
-final_result = converted_number + 50
+final_result = converted_number + 50      # বাংলা: 250 + 50 = 300
 
 print("\nExercise 3: String to Integer")
 
@@ -669,6 +738,7 @@ print("Final Result:", final_result)
 # ------------------------------------------------
 
 # Store three numerical values.
+# বাংলা: ৩টা সংখ্যার গড় বের করা
 
 num1 = 10
 num2 = 20
@@ -676,11 +746,11 @@ num3 = 30
 
 # Calculate the total of three numbers.
 
-total = num1 + num2 + num3
+total = num1 + num2 + num3       # বাংলা: মোট = 60
 
 # Calculate the average.
 
-average = total / 3
+average = total / 3              # বাংলা: গড় = 20.0
 
 print("\nExercise 4: Average Calculation")
 
@@ -717,6 +787,12 @@ print("Average:", average)
 #
 # These values are commonly used when training
 # Neural Networks using PyTorch.
+#
+# বাংলা: Deep Learning-এ variable দিয়ে ইনপুট ডেটা, মডেলের parameter, learning rate, batch size,
+# epoch সংখ্যা, prediction ও loss মান জমা রাখা হয়।
+#   learning_rate = মডেল প্রতি ধাপে কতটা বদলাবে (শেখার পায়ের ধাপ)
+#   epochs        = পুরো ডেটাসেট কতবার দেখব
+#   batch_size    = একসাথে কতগুলো নমুনা প্রসেস করব
 
 
 print("\n10. DEEP LEARNING EXAMPLE")
@@ -725,10 +801,10 @@ print("------------------------------")
 
 # Model training configuration
 
-learning_rate = 0.001
-epochs = 100
-batch_size = 32
-number_of_classes = 10
+learning_rate = 0.001        # বাংলা: float
+epochs = 100                 # বাংলা: int, ১০০ বার পুরো ডেটা দেখব
+batch_size = 32              # বাংলা: int, একবারে ৩২টা নমুনা
+number_of_classes = 10       # বাংলা: int, মোট ১০টা ক্লাস (যেমন ০-৯ অঙ্ক)
 
 # Displaying configuration values
 
