@@ -22,7 +22,6 @@ b = torch.tensor(0.0, requires_grad=True)         # শুরুতে b = 0
 
 # ---------- Autograd ----------
 y_pred = w * X + b                                # পূর্বাভাস
-y_pred_loss = None
 loss = ((y_pred - y_true) ** 2).mean()            # MSE loss
 loss.backward()                                   # autograd দিয়ে dL/dw, dL/db
 
