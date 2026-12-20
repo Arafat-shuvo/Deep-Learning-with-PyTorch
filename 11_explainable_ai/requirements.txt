@@ -1,0 +1,7 @@
+torch>=2.2
+torchvision>=0.17
+captum>=0.7
+shap>=0.45
+numpy>=1.24
+matplotlib>=3.7
+Pillow>=10.0

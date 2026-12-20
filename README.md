@@ -367,3 +367,8 @@ By completing this repository, I aim to:
 
 by MD.Arafat Hossain 
 AI Researcher
+
+
+## 11. Explainable AI (XAI)
+
+Learn post-hoc model explanations for computer-vision tasks with practical PyTorch examples: [Grad-CAM, Integrated Gradients, and SHAP](11_explainable_ai/README.md).
