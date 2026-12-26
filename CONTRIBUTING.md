@@ -65,6 +65,8 @@ To maintain consistency and code quality, please follow these guidelines:
 
 ## 4. Documentation Guidelines
 
+For Jupyter examples, use the [notebook sharing checklist](NOTEBOOK_SHARING.md) to review saved outputs and document how to reproduce the lesson.
+
 When contributing tutorials, explanations, or learning materials:
 
 - Explain each concept in simple, beginner-friendly language.
